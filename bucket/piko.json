@@ -1,0 +1,41 @@
+{
+    "version": "1.7.1",
+    "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
+    "homepage": "https://github.com/NihilDigit/piko",
+    "license": {
+        "identifier": "AGPL-3.0-or-later",
+        "url": "https://github.com/NihilDigit/piko/blob/main/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.7z",
+            "hash": "e5d9371e43ff5bfca1ed4e26db6acbe54cc781bd4da021b7bff8a0e220d5092c"
+        },
+        "arm64": {
+            "url": "https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.7z",
+            "hash": "00c40a98fb0f2f32e0f93f3ad9ebefe08b182f2613e43a2e74f73ddb9ac2a695"
+        }
+    },
+    "extract_dir": "Piko",
+    "shortcuts": [
+        [
+            "Piko.exe",
+            "Piko"
+        ]
+    ],
+    "persist": "data",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/NihilDigit/piko/releases/download/v$version/piko-windows-x64-$version.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/NihilDigit/piko/releases/download/v$version/piko-windows-arm64-$version.7z"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
